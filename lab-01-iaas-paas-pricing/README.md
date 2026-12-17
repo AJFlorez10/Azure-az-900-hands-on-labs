@@ -1,94 +1,44 @@
-\# Lab 01: Comparing IaaS and PaaS Pricing
-
-
-
-\## Microsoft Azure Fundamentals (AZ-900)
-
-
-
-\### Objective
-
-Compare the estimated monthly costs of Infrastructure as a Service (IaaS) and Platform as a Service (PaaS) using the Azure Pricing Calculator.
-
-
-
-\### Lab Environment
-
-\- Cloud Platform: Microsoft Azure
-
-\- Subscription: Pay-As-You-Go
-
-\- Tool: Azure Pricing Calculator
-
-\- Region: East US
-
-
-
-\### Services Used
-
-1\. Azure Virtual Machines (IaaS)
-
-2\. Azure App Service (PaaS)
-
-
-
-\### Lab Tasks
-
-\- \[ ] Configure a Windows Virtual Machine estimate
-
-\- \[ ] Configure an Azure App Service estimate
-
-\- \[ ] Compare estimated monthly costs
-
-\- \[ ] Export the pricing estimates to Excel
-
-\- \[ ] Document findings and screenshots
-
-
-
-\### Configuration
-
-
-
-\#### Virtual Machine
-
-\- Operating System: Windows
-
-\- Tier: Standard
-
-\- Size: D-series, 2 vCPUs, 8 GB RAM
-
-\- Quantity: 1
-
-\- Monthly Hours: 730
-
-
-
-\#### Azure App Service
-
-\- Operating System: Windows
-
-\- Tier: Standard S1
-
-\- Quantity: 1
-
-\- Monthly Hours: 730
-
-
-
 \### Results
 
-To be completed after performing the lab.
+
+
+The Azure Pricing Calculator was used to compare the estimated monthly costs of Infrastructure as a Service (IaaS) and Platform as a Service (PaaS).
 
 
 
-\### Screenshots
+| Azure Service | Cloud Model | Estimated Monthly Cost |
 
-Screenshots will be added after completing each exercise.
+|---|---|---|
+
+| Azure Virtual Machines (D2 v3) | IaaS | $137.24 |
+
+| Azure App Service (Standard S1) | PaaS | $73.00 |
+
+| \*\*Total\*\* | | \*\*$210.24\*\* |
 
 
 
-\### Key Learning Outcomes
+\### Cost Comparison
 
-To be completed after performing the lab.
+
+
+\- Monthly cost difference: $64.24
+
+\- Azure App Service is approximately 46.8% cheaper for the selected configurations.
+
+\- Both estimates use the East US region and 730 hours per month.
+
+\- These are estimated costs, not actual Azure charges.
+
+
+
+\### Evidence
+
+
+
+The exported pricing estimate is available in this folder:
+
+
+
+\[Azure Pricing Estimate](ExportedEstimate.xlsx)
 
